@@ -4,7 +4,6 @@
 <dict>
 	<key>CFBundleIdentifier</key><string>local.samsung-calls</string>
 	<key>CFBundleName</key><string>samsung-calls</string>
-	<key>NSBluetoothAlwaysUsageDescription</key><string>Not used by this version.</string>
 	<key>NSMicrophoneUsageDescription</key><string>Sends your voice to the person on the call.</string>
 </dict>
 </plist>

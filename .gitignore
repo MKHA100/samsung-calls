@@ -1,7 +1,6 @@
 build/
 app-backup*/
 app/my-logo.png
-bluetooth/samsung-calls
 wifi/wifi-calls
 pairing.json
 *.log

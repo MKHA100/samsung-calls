@@ -87,13 +87,15 @@ If your SDK is not in `~/Library/Android/sdk`, set `ANDROID_HOME`. When building
 
 A small Java helper runs on the phone with the same access as `adb shell`. Android lets that user capture the caller's voice and play sound into the call. The helper sends the audio to the Mac app, which plays it and sends your voice back.
 
-[How it was built](docs/how-it-was-built.md) covers the whole process, including the Bluetooth version that failed and why.
+The two find each other with Bonjour: the phone announces itself and the Mac listens. Nothing keeps checking for calls either. Android notifies the helper, like a doorbell, and the helper tells the Mac.
+
+- [Architecture](docs/architecture.md): how they connect and what happens when a call arrives, with diagrams
+- [How it was built](docs/how-it-was-built.md): the whole process, step by step
 
 | Folder | What it is |
 |---|---|
 | `app/` | The Mac app and the phone helper |
 | `wifi/` | The first working version, a Terminal program |
-| `bluetooth/` | The first attempt. It controls calls but cannot carry sound |
 
 ## License
 
