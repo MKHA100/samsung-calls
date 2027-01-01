@@ -6,7 +6,7 @@ The project was built with Claude Code, an AI coding assistant, over many rounds
 
 ## 1. Reaching the call's sound
 
-The sound is the hardest part, so it came first. Ordinary Android apps cannot touch call audio. But the user that `adb shell` runs as has extra permissions, including `CALL_AUDIO_INTERCEPTION`, `CAPTURE_AUDIO_OUTPUT` and `MODIFY_PHONE_STATE`.
+The sound is the hardest part. Ordinary Android apps cannot touch call audio. But the user that `adb shell` runs as has extra permissions, including `CALL_AUDIO_INTERCEPTION`, `CAPTURE_AUDIO_OUTPUT` and `MODIFY_PHONE_STATE`.
 
 Android can run a Java program as that user without installing an app, using `app_process`. A tiny read-only check (`wifi/Probe.java`) asked the phone whether its call audio could be intercepted. It said yes, so the plan was possible without root.
 
