@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>local.samsung-calls</string>
+	<key>CFBundleName</key><string>samsung-calls</string>
+	<key>NSBluetoothAlwaysUsageDescription</key><string>Connects to your phone to take calls.</string>
+	<key>NSMicrophoneUsageDescription</key><string>Sends your voice to the person on the call.</string>
+</dict>
+</plist>
